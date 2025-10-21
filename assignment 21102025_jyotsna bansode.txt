@@ -1,0 +1,55 @@
+Task 2 (Jyotsna Bansode)
+
+
+From: Hugo Enrique osorio <hugo23_5@hotmail.co.uk> 
+Date: 18 October 2016 at 13:34:36 BST 
+To: youremailaddress@hotmail.co.uk 
+Subject: Support Center: Tax refund
+
+HMRC H0928753
+
+Hello
+
+New Tax Calculation
+
+We have determined that you are eligible to receive a tax refund of 209.27 GBP.
+Please submit the tax refund request
+
+Please Click Refund and submit the tax refund request.
+
+Note: A refund can be delayed a variety of reasons, for example submitting invalid records or applying after deadline.
+
+
+
+
+Phishing Traits Found in the Email:
+
+1. Suspicious Sender
+Email address: hugo23_5@hotmail.co.uk
+Red flag – HMRC (a government agency) would never use a personal Hotmail account. Legitimate HMRC emails typically come from domains like @gov.uk or @hmrc.gov.uk.
+
+2. Generic Greeting
+Begins with just “Hello”
+A real tax email would address you by your full name, especially if it's sensitive financial communication.
+
+3. Urgency + Enticement
+“You are eligible to receive a tax refund of 209.27 GBP”
+Classic phishing lure – using a believable but arbitrary amount to get you to click without thinking.
+
+4. Call to Action via Link
+“Please Click Refund and submit...”
+High-risk – urging the recipient to click a link, likely leading to a malicious or credential-harvesting site. No legitimate government message would ask you to click a generic link like this without authentication.
+
+5. Grammatical Issues
+Awkward phrasing like:
+“Please Click Refund” (missing punctuation or proper sentence structure)
+“a variety of reasons, for example submitting invalid records…” (clumsy and unprofessional wording)
+Legitimate government emails are proofread and clear.
+
+6. No Official Branding or Contact Info
+No HMRC logo, signature, or proper contact info
+Phishing emails often lack professional formatting, branding, or footer info you'd expect in official government communication.
+
+7. Mismatch Between Subject and Sender
+Subject: “Support Center: Tax refund”
+Makes it sound like a helpdesk request, but there’s no mention of an actual support ticket, reference number, or structured email content.
